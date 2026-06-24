@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thành Viên AXKLT</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    overflow:auto;
+}
+
+.page{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(10px);
+
+    border:2px solid #7b00ff;
+
+    color:white;
+
+    box-shadow:
+    0 0 20px #7b00ff,
+    0 0 40px #7b00ff;
+}
+
+.back{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#7b00ff;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    margin-bottom:25px;
+}
+
+.back:hover{
+    opacity:.8;
+}
+
+.title-page{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:gold;
+
+    text-shadow:
+    0 0 10px gold,
+    0 0 20px gold;
+}
+
+.rank{
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.members{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:15px;
+}
+
+.member{
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.3s;
+}
+
+.member:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 15px #7b00ff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<a href="index.html" class="back">
+⬅ Quay lại Trang Chủ
+</a>
+
+<h1 class="title-page">
+👥 THÀNH VIÊN QUÂN ĐOÀN AXKLT
+</h1>
+
+<div class="rank">
+<h2>👑 Chủ Quân Đoàn</h2>
+<p><strong>Hiển</strong></p>
+</div>
+
+<div class="rank">
+<h2>⭐ Quyền Chủ Quân Đoàn</h2>
+<p><strong>Được</strong></p>
+</div>
+
+<h2 style="margin-bottom:20px;">
+⚔️ Danh Sách Thành Viên
+</h2>
+
+<div class="members">
+
+<div class="member">Kiệt</div>
+
+<div class="member">Minh K7</div>
+
+<div class="member">Minh</div>
+
+<div class="member">Ngọc</div>
+
+<div class="member">Lâm</div>
+
+<div class="member">Vinh</div>
+
+<div class="member">Phong</div>
+
+<div class="member">Và nhiều thành viên khác...</div>
+
+
+</div>
+
+<div class="leader">
+👑 CHỦ QUÂN ĐOÀN HIỂN 👑
+
+</div>
+
+</body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="nhac.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">🔊</button>
+
+</div>
+
+<!-- NHẠC NỀN -->
+<audio id="bgMusic" loop>
+    <source src="nhac.mp3" type="audio/mpeg">
+</audio>
+
+<!-- NÚT NHẠC -->
+<button id="musicBtn">🔊</button>
+
+<script src="main.js"></script>
+
+</body>
+</html>
